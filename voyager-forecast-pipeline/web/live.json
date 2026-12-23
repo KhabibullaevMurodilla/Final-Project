@@ -1,23 +1,23 @@
 {
-  "fetched_at": "2026-12-22T22:01:58.446055+00:00",
+  "fetched_at": "2026-12-23T02:27:19.595267+00:00",
   "voyager1": {
-    "distance_au": 172.726,
+    "distance_au": 172.736,
     "radial_velocity_km_s": 16.881,
-    "as_of": "2026-12-22T22:01:58.749353+00:00",
+    "as_of": "2026-12-23T02:27:19.863495+00:00",
     "source": "JPL Horizons System (live ephemeris)"
   },
   "voyager2": {
-    "distance_au": 144.807,
+    "distance_au": 144.816,
     "radial_velocity_km_s": 15.047,
-    "as_of": "2026-12-22T22:01:59.131121+00:00",
+    "as_of": "2026-12-23T02:27:20.044671+00:00",
     "source": "JPL Horizons System (live ephemeris)"
   },
   "solar_wind_near_earth": {
-    "speed_km_s": 313.7,
-    "density_p_cm3": 1.18,
-    "temperature_k": 31513.0,
-    "bt_nT": 2.34,
-    "time_tag": "2026-12-22T21:56:00",
+    "speed_km_s": 307.2,
+    "density_p_cm3": 1.13,
+    "temperature_k": 26717.0,
+    "bt_nT": 3.4,
+    "time_tag": "2026-12-23T02:23:00",
     "source": "NOAA SWPC real-time solar wind (RTSW, SOLAR1)"
   }
 }
